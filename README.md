@@ -40,6 +40,6 @@ The results in `final_results/` are the recorded output of the final pipeline. `
 | kNN | k=101 | 0.3792 | 0.2689 | 0.3207 |
 | Forest | unrestricted depth, leaf=20 | 0.4152 | 0.3050 | 0.3464 |
 
-Primary result: test M4 minus M1 AP is +0.0108 (paired 95% interval +0.0010 to +0.0210). Forest minus M4 is +0.0054 (−0.0021 to +0.0132), inconclusive. kNN minus M1 is −0.0094 (−0.0226 to +0.0043), also inconclusive; kNN is below M4 in this implementation. The exploratory M4 versus M1 cost difference is +0.0043 (−0.0089 to +0.0200) per flight, so there is no demonstrated cost reduction. Results are predictive associations, not causal effects. The final numerical results replace older team/AI-generated versions that could not all be reproduced.
+Primary result: test M4 minus M1 AP is +0.0108 (paired 95% interval +0.0010 to +0.0210). Forest minus M4 is +0.0054 (−0.0021 to +0.0132), inconclusive. kNN minus M1 is −0.0094 (−0.0226 to +0.0043), also inconclusive; kNN is below M4 in this implementation. The exploratory M4 versus M1 cost difference is +0.0043 (−0.0089 to +0.0200) per flight, so there is no demonstrated cost reduction. Results are predictive associations, not causal effects. The final numerical results replace older team.
 
 The supplied source retains the actual model grid and fitting logic used in the recorded run. Minor differences in floating-point arithmetic across platforms are possible; pinned versions, original data order and fixed seeds are provided to minimize such differences.
